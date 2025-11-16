@@ -15,7 +15,7 @@
     "react-dom": "^16.10.2"
   },
   "devDependencies": {
-    "@neutrinojs/react": "^8.3.0",
+    "@neutrinojs/react": "^9.5.0",
     "neutrino": "^8.3.0"
   }
 }
